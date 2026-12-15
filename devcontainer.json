@@ -1,1 +1,5 @@
+{
+  "postCreateCommand": "curl -fsSL https://opencode.ai | bash",
+  "postAttachCommand": "~/.opencode/bin/opencode pair --remote"
+}
 
